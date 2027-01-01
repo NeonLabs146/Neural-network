@@ -1,2 +1,3 @@
 # Neural-network
-This is the educational materials of Neural Networks by Er. Kiran Bagale Sir :D
+The course try to cover the fundamentals and the core concept on Neural Networks.
+The content are educational materials on Neural Networks (by Er. Kiran Bagale) lectures.
